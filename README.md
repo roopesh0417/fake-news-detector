@@ -34,7 +34,7 @@ With the rise of misinformation on the internet, it's crucial to develop tools t
 
 How to Run
 1. Clone the repository:
-                          git clone https://github.com/your-username/your-repo-name.git
+                          git clone https://github.com/roopesh0417/fake-news-detector.git
 
 2. Install the required packages:
                                  pip install -r requirements.txt
@@ -52,4 +52,5 @@ Input: "The Prime Minister announced a new scheme today..."
 Output: Real News
 Input: "Aliens have landed and are giving interviews..."
 Output: Fake News
+
 
